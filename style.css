@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+section{
+    width: 100%;
+    height: 300vh;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: column;
+    /* opacity: 0.5; */
+
+}
+@font-face {
+    font-family: 'urania';
+    src: url(./fonts/Urania-Light.otf);
+}
+section>nav{
+    height: 55vh;
+    width: 80px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    position: fixed;
+    right: 10px;
+    top: 180px;
+    border: 0.5px solid gray;
+    /* box-shadow: 10px 10px px black; */
+    border-radius: 20px ;
+}
+/* section>nav .bi{
+    font-size: 80px;
+} */
+nav>.item{
+    position: relative;
+    /* width: 100%; */
+}
+nav>.item:hover span{
+    opacity: 1;
+    pointer-events: auto;
+}
+nav>.item span{
+    position: absolute;
+    top: 50%;
+    right: 120%;
+    transform: translateY(-50%);
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+nav>.item span::after{
+    content:'';
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%);
+    border-width: 5px;
+    border-style: solid;
+    /* border-color: transparent black transparent transparent; */
+}
+nav>.item svg, nav>.item img{
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+nav>.item:hover svg, nav>.item:hover img{
+    transform: scale(1.2);
+}
+.home-banner{
+    height:100vh;
+    width: 100%;
+    background: linear-gradient(white,white,rgb(255, 196, 87));
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    
+}
+.name{
+    position:absolute;
+    top: 10px;
+    left: 80px;
+    font-size: 80px;
+    font-weight: bold;
+    font-family: 'urania';
+
+}
+.profile>img{
+    height: 320px;
+    width:320px;
+    border: 0px solid black;
+    border-radius: 50%;
+    /* background: linear-gradient(white, white, rgb(255, 196, 87));
+    backdrop-filter: blur(10px); */
+
+    /* position: absolute;
+    top: 250px;
+    left: 120px; */
+    /* background-color: antiquewhite; */
+}
+.details{
+    /* position: absolute;
+    top: 250px;
+    left:40%; */
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    
+}
+.details>h2{
+    font-size: 60px;
+    font-weight: 800;
+    font-family: 'urania';
+    padding-bottom: 20px;
+}
+.details>p{
+    font-size: medium;
+    font-family: 'urania';
+
+
+}
+.home-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 250px;
+    opacity: 1;
+    
+}
+.about-me{
+    width: 100%;
+    height: 100vh;
+    /*  qq  q   background: linear-gradient(rgb(255, 196, 87), rgb(255, 196, 87), white); */
+    /* background-color: rgba(255, 189, 68, 0.481); */
+}
